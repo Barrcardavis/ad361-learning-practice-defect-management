@@ -14,3 +14,19 @@
 
 ## Step 3: Severity and Priority
 ![alt text](image-3.png)
+
+## Defect Tracking and Retesting
+![alt text](image-5.png)
+
+### Retest Procedure
+1. Open the Add Booking page.
+2. Select a rental.
+3. Enter a valid date.
+4. Enter a guest count greater than 12.
+5. Click Confirm Booking.
+
+### Expected Result After Fix
+The application displays an error message and prevents the booking from being saved.
+
+### Closure Criteria
+The defect can be marked Closed when the application consistently rejects guest counts greater than 12 and displays an appropriate error message.
